@@ -1,0 +1,15 @@
+streamlit>=1.36.0
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+matplotlib
+seaborn
+torch
+torchvision
+Pillow
+transformers
+shap
+plotly
+xgboost
+joblib
