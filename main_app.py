@@ -27,7 +27,7 @@ st.markdown("""
 
 pages = {
     "Home": [
-        st.Page("home.py", title="AI Models Hub", icon="🏠", default=True)
+        st.Page("home.py", title="AI Decision and Prediction Hub", icon="🏠", default=True)
     ],
     "Machine Learning Models": [
         st.Page("Credit Card Detection/app.py", title="Credit Card Fraud Detection", icon="🔍", url_path="credit_card_fraud"),
