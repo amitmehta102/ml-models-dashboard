@@ -11,7 +11,7 @@ try:
 except Exception:
     pass
 
-st.title("🤖 AI Models Hub")
+st.title("🤖 AI Decision and Prediction Hub")
 st.markdown("### Welcome to the centralized hub for all your Machine Learning projects!")
 st.markdown("Select a model below to begin.")
 
